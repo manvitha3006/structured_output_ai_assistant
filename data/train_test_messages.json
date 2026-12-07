@@ -1,0 +1,50 @@
+[
+  {
+    "message": "I want to apply for admission this fall.",
+    "expected_category": "admissions"
+  },
+  {
+    "message": "What documents are needed for enrollment?",
+    "expected_category": "admissions"
+  },
+  {
+    "message": "Is computer science program eligibility open?",
+    "expected_category": "admissions"
+  },
+  {
+    "message": "My scholarship has not been credited.",
+    "expected_category": "financial_aid"
+  },
+  {
+    "message": "How can I apply for financial aid?",
+    "expected_category": "financial_aid"
+  },
+  {
+    "message": "I need help with tuition fee payment.",
+    "expected_category": "financial_aid"
+  },
+  {
+    "message": "The microscope in the laboratory is broken.",
+    "expected_category": "laboratory"
+  },
+  {
+    "message": "Can I book lab equipment for an experiment?",
+    "expected_category": "laboratory"
+  },
+  {
+    "message": "The lab room has no working projector.",
+    "expected_category": "laboratory"
+  },
+  {
+    "message": "I cannot log in to the student portal.",
+    "expected_category": "technical_support"
+  },
+  {
+    "message": "My campus Wi-Fi keeps disconnecting.",
+    "expected_category": "technical_support"
+  },
+  {
+    "message": "The university email password reset failed.",
+    "expected_category": "technical_support"
+  }
+]

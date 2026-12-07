@@ -1,0 +1,50 @@
+[
+  {
+    "message": "When does the undergraduate admission application close?",
+    "expected_category": "admissions"
+  },
+  {
+    "message": "Please explain the enrollment process for new students.",
+    "expected_category": "admissions"
+  },
+  {
+    "message": "I need the eligibility criteria for the data science course.",
+    "expected_category": "admissions"
+  },
+  {
+    "message": "My student grant has been delayed for two months.",
+    "expected_category": "financial_aid"
+  },
+  {
+    "message": "Where can I submit a tuition assistance request?",
+    "expected_category": "financial_aid"
+  },
+  {
+    "message": "I was charged twice for my semester fees.",
+    "expected_category": "financial_aid"
+  },
+  {
+    "message": "The chemistry lab's centrifuge is making unusual noise.",
+    "expected_category": "laboratory"
+  },
+  {
+    "message": "How do I reserve a lab bench for practicals?",
+    "expected_category": "laboratory"
+  },
+  {
+    "message": "The lab safety goggles stock is empty.",
+    "expected_category": "laboratory"
+  },
+  {
+    "message": "The student portal displays a 500 error.",
+    "expected_category": "technical_support"
+  },
+  {
+    "message": "I forgot my account password and cannot access email.",
+    "expected_category": "technical_support"
+  },
+  {
+    "message": "The classroom computer cannot connect to the campus network.",
+    "expected_category": "technical_support"
+  }
+]

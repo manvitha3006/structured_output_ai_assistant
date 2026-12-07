@@ -1,0 +1,37 @@
+[
+  {
+    "case": "invalid category",
+    "raw": "{\"category\":\"housing\",\"response\":\"Sent.\"}",
+    "expected_error": "invalid_category"
+  },
+  {
+    "case": "empty raw output",
+    "raw": "",
+    "expected_error": "empty_response"
+  },
+  {
+    "case": "malformed JSON",
+    "raw": "{\"category\":\"laboratory\",\"response\":",
+    "expected_error": "malformed_json"
+  },
+  {
+    "case": "empty response field",
+    "raw": "{\"category\":\"laboratory\",\"response\":\"   \"}",
+    "expected_error": "empty_response_field"
+  },
+  {
+    "case": "missing key",
+    "raw": "{\"category\":\"laboratory\"}",
+    "expected_error": "schema_keys_mismatch"
+  },
+  {
+    "case": "extra key",
+    "raw": "{\"category\":\"laboratory\",\"response\":\"OK\",\"priority\":\"high\"}",
+    "expected_error": "schema_keys_mismatch"
+  },
+  {
+    "case": "wrong top-level type",
+    "raw": "[\"laboratory\",\"OK\"]",
+    "expected_error": "wrong_top_level_type"
+  }
+]
